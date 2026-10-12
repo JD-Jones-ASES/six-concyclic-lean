@@ -65,7 +65,7 @@ sources:
       tree, as their docstrings say.
   - title: "Six concyclic points satisfy the Euclidean Ramsey tensor criterion (the research note of this repository)"
     authors: ["JD Jones"]
-    id: "note/main.tex and note/main.pdf in this repository (CC BY-SA 4.0)"
+    id: "note/main.tex and note/main.pdf in this repository"
     type: "original-proof"
     relationship: "other"
     author_endorsement: "participated"

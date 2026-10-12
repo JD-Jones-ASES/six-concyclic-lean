@@ -20,6 +20,4 @@ Certificate 0002 shows only that the heptagon fails the criterion; that it is no
 needs the necessity half of the classification or Theorem 1 of "A cyclic non-Ramsey heptagon"
 (arXiv:2609.23327).
 
-License: the note (`main.tex`, `main.pdf`) and the `NOTES.md` files are
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); the `verify.py` programs are [MIT](../LICENSE), like the
-rest of the repository.
+License: [MIT](../LICENSE), like the rest of the repository.

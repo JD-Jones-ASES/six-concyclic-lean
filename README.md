@@ -61,7 +61,7 @@ runs every check (the pins, the source guard, the definition and statement compa
 certificates, the build with the axiom audit, the module-resolution check, the elaboration check of the
 ten definitions against the Challenge, and Palomar's core-notation audit); [VERIFICATION.md](VERIFICATION.md) lists them and their limits. [PROOF.md](PROOF.md) gives the
 mathematics with the Lean name of every step, [DISCLOSURE.md](DISCLOSURE.md) the assistance statement, and
-[note/](note/README.md) the research note (CC BY-SA 4.0) with its exact certificates.
+[note/](note/README.md) the research note with its exact certificates.
 
 License: [MIT](LICENSE); the restated definitions and a few adapted lemmas derive from Apache-2.0 work of OpenAI
 ([NOTICE](NOTICE), [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)).
